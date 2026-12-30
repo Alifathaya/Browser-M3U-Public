@@ -20,4 +20,4 @@ Unduh APK terbaru dari [GitHub Releases](https://github.com/Alifathaya/Browser-M
 
 ---
 
-Versi terbaru: **2.1.37**
+Versi terbaru: **2.1.38**
